@@ -4,7 +4,10 @@
 
 ## Packages in other languages
 
-- [C#/.NET](https://msdn.microsoft.com/en-us/library/microsoft.win32.registry(v=vs.110).aspx)
+- C#/.NET
+  - [`GetValue`/`SetValue`](https://msdn.microsoft.com/en-us/library/microsoft.win32.registry(v=vs.110).aspx)
+  - [`RegistryKey` class](https://msdn.microsoft.com/en-us/library/microsoft.win32.registrykey(v=vs.110).aspx) ([source](https://github.com/dotnet/coreclr/blob/master/src/mscorlib/src/Microsoft/Win32/RegistryKey.cs))
+
 - [Python](https://docs.python.org/3/library/winreg.html)
 - [Ruby Win32/Registry](http://ruby-doc.org/stdlib-1.9.2/libdoc/dl/rdoc/Win32/Registry.html)
 - [Perl TieRegistry](http://search.cpan.org/~adamk/Win32-TieRegistry-0.26/lib/Win32/TieRegistry.pm)
